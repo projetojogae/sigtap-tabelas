@@ -1,0 +1,8 @@
+{
+  "name": "sigtap-tabelas",
+  "private": true,
+  "type": "module",
+  "description": "Cópia pública da Tabela Unificada SIGTAP (DATASUS) usada pelo app SIGTAP JogaeStudio",
+  "scripts": { "sincronizar": "node sincronizar.mjs" },
+  "dependencies": { "basic-ftp": "^5.0.5" }
+}
